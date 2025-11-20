@@ -1,4 +1,4 @@
-
+import globals from "globals";
 import { defineConfig } from "eslint/config";
 import js from "@eslint/js";
 
@@ -13,5 +13,10 @@ export default defineConfig([
       "no-unused-vars": "error",
       "no-undef": "error",
     },
+    languageOptions: {
+      globals: {
+        ...globals.node,
+      }
+    }
   },
 ]);

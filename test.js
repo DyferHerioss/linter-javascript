@@ -1,5 +1,5 @@
 const getBalance = (user) => {
-  return "Hello"
+  return "Hello : " + user;
 }
 
-console.log(getBalance("dude"))
+console.log(getBalance("Dude"))
